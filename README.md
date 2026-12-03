@@ -1,0 +1,2 @@
+# smartdine
+my smartdine
